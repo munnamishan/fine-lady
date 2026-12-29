@@ -1,0 +1,11 @@
+body{margin:0;background:#F6F1F4;color:#2C1424;font:17px/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
+header{background:#8E1868;color:#fff;padding:28px 20px}
+header a{color:#fff}
+header>*,main,footer{max-width:680px;margin-left:auto;margin-right:auto}
+h1{font-size:28px;line-height:1.25;margin-top:0;margin-bottom:4px}
+header p{margin-top:0;margin-bottom:0}
+main{padding:24px 20px 8px}
+h2{font-size:20px;margin:28px 0 6px}
+p,ul{margin:0 0 12px}
+main a,footer a{color:#8E1868}
+footer{padding:16px 20px 48px;border-top:1px solid #E7D5E0;font-size:15px}
